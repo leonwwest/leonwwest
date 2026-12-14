@@ -1,19 +1,24 @@
 # Leon Westermeir
 
-**DevOps & Cloud Platform Engineering**<br>
-Terraform · Azure · Kubernetes · GitOps · CI/CD · Observability
+**IT Consultant at Woodmark Consulting GmbH since October 2026 · Augsburg, Germany**
 
-I am a System Engineer moving into DevOps and Platform Engineering roles. I build small,
-reproducible platforms that make infrastructure changes, delivery controls and recovery paths
-inspectable through code, tests, CI evidence and runbooks.
+I build tools for teams that spend too much time checking spreadsheets, moving files and reconciling monthly reports. My background is in systems integration and International Information Systems (B.Sc.).
 
-My background combines systems integration with International Information Systems (B.Sc.). I am
-looking for a **full-time DevOps, Cloud Platform or Infrastructure Automation role** around
-Augsburg, hybrid in Munich or remote across Germany.
+## Automatisierung für kleine Teams
 
-[Portfolio](https://ibmw-automations.de) · [Email](mailto:leon.westermeir@ibmw-engineering.com)
+Für ausgewählte Nebenprojekte automatisiere ich Excel- und CSV-Auswertungen oder setze einen klar abgegrenzten Ablauf in Microsoft 365 um. Zum Einstieg reichen eine Beschreibung des manuellen Schritts und ein Beispiel für das gewünschte Ergebnis. Bitte keine Kundendaten per E-Mail senden.
 
-## Start here: 10-minute review path
+[Projekt anfragen](mailto:leon.westermeir@ibmw-engineering.com?subject=Projektanfrage%20Automatisierung) · [Interaktive Demo](https://operations-kpi-automation-demo.vercel.app/)
+
+| Aufgabe | Beispiel zum Ausprobieren |
+| --- | --- |
+| Fehlerhafte Zeilen vor dem Monatsbericht erkennen | [Datenprüfung mit Python, FastAPI und Power Query](https://github.com/leonwwest/operations-kpi-automation-demo) |
+| Microsoft-365-Konfiguration nachvollziehbar prüfen | [Tenant Guard mit synthetischen Testdaten](https://github.com/leonwwest/azure-m365-automation-lab) |
+| Lagerbestände und Nachbestellungen überblicken | [SmartStock im Browser](https://leonwwest.github.io/smartstock-portfolio/) · [Code](https://github.com/leonwwest/smartstock-portfolio) |
+
+These are personal examples. They contain no claims about my employer’s projects.
+
+## Cloud and platform engineering
 
 1. [Azure Platform IaC](https://github.com/leonwwest/azure-platform-iac-lab)<br>
    Terraform, AzureRM v5, secretless GitHub OIDC, policy tests, security scans and a protected apply
