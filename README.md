@@ -1,14 +1,12 @@
 # Leon Westermeir
 
-**IT Consultant at Woodmark Consulting GmbH since October 2026 · Augsburg, Germany**
+**Augsburg, Germany**
 
 I build tools for teams that spend too much time checking spreadsheets, moving files and reconciling monthly reports. My background is in systems integration and International Information Systems (B.Sc.).
 
-## Automatisierung für kleine Teams
+## Beispiele
 
-Für ausgewählte Nebenprojekte automatisiere ich Excel- und CSV-Auswertungen oder setze einen klar abgegrenzten Ablauf in Microsoft 365 um. Zum Einstieg reichen eine Beschreibung des manuellen Schritts und ein Beispiel für das gewünschte Ergebnis. Bitte keine Kundendaten per E-Mail senden.
-
-[Projekt anfragen](mailto:leon.westermeir@ibmw-engineering.com?subject=Projektanfrage%20Automatisierung) · [Interaktive Demo](https://operations-kpi-automation-demo.vercel.app/)
+[Interaktive Demo](https://operations-kpi-automation-demo.vercel.app/)
 
 | Aufgabe | Beispiel zum Ausprobieren |
 | --- | --- |
